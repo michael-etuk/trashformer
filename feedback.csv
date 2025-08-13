@@ -1,0 +1,3 @@
+image_filename,predicted_label,result
+trash.jpg,Trash,correct
+B90A8589-2.jpg,Not Trash,correct
